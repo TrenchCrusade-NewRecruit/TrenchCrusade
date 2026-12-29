@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="10" revision="19" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="20" revision="20" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Equipment" id="6fa6-9678-f5af-3bf2" hidden="false">
       <selectionEntries>
@@ -6231,6 +6231,7 @@ In addition when this unit take the Retreat Action, Melee Attack Success Roll ma
                                 <infoLink name="Molotov Cocktail" id="1cf8-a242-68a8-5b19" hidden="false" type="profile" targetId="b16a-e1fa-433f-efc0"/>
                                 <infoLink name="Assault" id="d3a3-ebfb-542d-b825" hidden="false" type="rule" targetId="3136-7aab-4bde-9583"/>
                                 <infoLink name="Fire" id="592a-684b-9622-5304" hidden="false" type="rule" targetId="3f12-9eb3-07f7-03bb"/>
+                                <infoLink name="Fumble" id="ef42-fbf2-0e53-41b4" hidden="false" type="rule" targetId="9320-a2f4-d0ff-4201"/>
                                 <infoLink name="Grenade" id="a3d5-ec47-6271-3bc5" hidden="false" type="rule" targetId="1c58-0dce-e86e-b0dc"/>
                                 <infoLink name="Ignore [Modifier]" id="4d13-51c2-1a4c-c9cf" hidden="false" type="rule" targetId="fd2f-4a14-7db4-8ec9"/>
                                 <infoLink name="Ignore Armour" id="e531-8de8-7614-2fb8" hidden="false" type="rule" targetId="f745-3388-e51a-0637"/>
@@ -6525,6 +6526,7 @@ In addition when this unit take the Retreat Action, Melee Attack Success Roll ma
                                 <infoLink name="Incendiary Grenades" id="3a28-e5d7-b8b0-a391" hidden="false" type="profile" targetId="3bfd-2c1d-2d6b-a36c"/>
                                 <infoLink name="Assault" id="8cc1-e47b-ccb7-727c" hidden="false" type="rule" targetId="3136-7aab-4bde-9583"/>
                                 <infoLink name="Fire" id="4a75-4bfd-502e-5c1d" hidden="false" type="rule" targetId="3f12-9eb3-07f7-03bb"/>
+                                <infoLink name="Fumble" id="7340-0762-3aa2-4e06" hidden="false" type="rule" targetId="9320-a2f4-d0ff-4201"/>
                                 <infoLink name="Ignore [Modifier]" id="434a-d86e-61b9-bbb1" hidden="false" type="rule" targetId="fd2f-4a14-7db4-8ec9"/>
                                 <infoLink name="Ignore Armour" id="e9a9-5b68-6bdc-7d70" hidden="false" type="rule" targetId="f745-3388-e51a-0637"/>
                               </infoLinks>

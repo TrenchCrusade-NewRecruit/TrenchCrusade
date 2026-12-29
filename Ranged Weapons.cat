@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="8ef4-3a38-8adb-53ba" name="Ranged Weapons" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="16" revision="2" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="8ef4-3a38-8adb-53ba" name="Ranged Weapons" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="20" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="upgrade" import="true" name="Anti-Materiel Rifle" hidden="false" id="19f3-086f-a5ad-f662">
       <profiles>
@@ -367,7 +367,7 @@
           <characteristics>
             <characteristic name="Type" typeId="f90e-171a-4ca6-3845">Grenade</characteristic>
             <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">8&quot;</characteristic>
-            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">ASSAULT, BLAST 2”, IGNORE COVER, IGNORE LONG RANGE, SHRAPNEL</characteristic>
+            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">ASSAULT, BLAST 2”, FUMBLE, IGNORE COVER, IGNORE LONG RANGE, SHRAPNEL</characteristic>
             <characteristic name="Rules" typeId="87f0-637b-734a-22eb"/>
           </characteristics>
         </profile>
@@ -375,6 +375,7 @@
       <infoLinks>
         <infoLink name="Assault" id="9669-1357-734d-16a1" hidden="false" type="rule" targetId="3136-7aab-4bde-9583"/>
         <infoLink name="Blast" id="490a-a9d1-98bc-675a" hidden="false" type="rule" targetId="263d-6520-5629-c027"/>
+        <infoLink name="Fumble" id="97e3-ec74-709f-47ba" hidden="false" type="rule" targetId="9320-a2f4-d0ff-4201"/>
         <infoLink name="Ignore [Modifier]" id="aff4-2e93-6ada-90d3" hidden="false" type="rule" targetId="fd2f-4a14-7db4-8ec9"/>
         <infoLink name="Shrapnel" id="4e35-bd4b-f166-01a7" hidden="false" type="rule" targetId="200f-a7a6-f8a7-8232"/>
       </infoLinks>
@@ -388,7 +389,7 @@
           <characteristics>
             <characteristic name="Type" typeId="f90e-171a-4ca6-3845">Grenade</characteristic>
             <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">8&quot;</characteristic>
-            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">-1 INJURY DICE, ASSAULT, BLAST 3”, GAS, IGNORE ARMOUR, IGNORE COVER, IGNORE LONG RANGE</characteristic>
+            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">-1 INJURY DICE, ASSAULT, BLAST 3”, FUMBLE, GAS, IGNORE ARMOUR, IGNORE COVER, IGNORE LONG RANGE</characteristic>
             <characteristic name="Rules" typeId="87f0-637b-734a-22eb"/>
           </characteristics>
         </profile>
@@ -396,6 +397,7 @@
       <infoLinks>
         <infoLink name="Assault" id="f307-4bef-23ba-bf87" hidden="false" type="rule" targetId="3136-7aab-4bde-9583"/>
         <infoLink name="Blast" id="3d05-5240-6eac-f1cf" hidden="false" type="rule" targetId="263d-6520-5629-c027"/>
+        <infoLink name="Fumble" id="fa45-8a92-fbb0-4a81" hidden="false" type="rule" targetId="9320-a2f4-d0ff-4201"/>
         <infoLink name="Ignore Armour" id="ee36-8640-430d-de20" hidden="false" type="rule" targetId="f745-3388-e51a-0637"/>
         <infoLink name="Gas" id="8f0b-f4e6-bd80-0942" hidden="false" type="rule" targetId="2c6e-81c8-6c20-b5b7"/>
         <infoLink name="Ignore [Modifier]" id="eed1-9b37-b6e5-18dd" hidden="false" type="rule" targetId="fd2f-4a14-7db4-8ec9"/>
@@ -410,7 +412,7 @@
           <characteristics>
             <characteristic name="Type" typeId="f90e-171a-4ca6-3845">Grenade</characteristic>
             <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">8&quot;</characteristic>
-            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">ASSAULT, FIRE, IGNORE COVER, IGNORE LONG RANGE</characteristic>
+            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">ASSAULT, FIRE, FUMBLE, IGNORE COVER, IGNORE LONG RANGE</characteristic>
             <characteristic name="Rules" typeId="87f0-637b-734a-22eb">**Liquid Fire**: If the Success Roll for a Ranged Attack made with an Incendiary Grenade is a Critical Success then the Injury Roll for the attack has the IGNORE ARMOUR Keyword</characteristic>
           </characteristics>
         </profile>
@@ -419,6 +421,7 @@
         <infoLink name="Assault" id="a925-e2b3-4d93-c138" hidden="false" type="rule" targetId="3136-7aab-4bde-9583"/>
         <infoLink name="Ignore [Modifier]" id="3079-3172-4ec8-49f1" hidden="false" type="rule" targetId="fd2f-4a14-7db4-8ec9"/>
         <infoLink name="Fire" id="f4cc-32b1-ccbf-7ae9" hidden="false" type="rule" targetId="3f12-9eb3-07f7-03bb"/>
+        <infoLink name="Fumble" id="37af-734f-8e94-40cf" hidden="false" type="rule" targetId="9320-a2f4-d0ff-4201"/>
         <infoLink name="Ignore Armour" id="a279-8366-4e0d-431b" hidden="false" type="rule" targetId="f745-3388-e51a-0637"/>
       </infoLinks>
       <constraints>
@@ -431,7 +434,7 @@
           <characteristics>
             <characteristic name="Type" typeId="f90e-171a-4ca6-3845">Grenade</characteristic>
             <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">6&quot;</characteristic>
-            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">-1 INJURY DICE, ASSAULT, FIRE, IGNORE COVER, IGNORE LONG RANGE</characteristic>
+            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">-1 INJURY DICE, ASSAULT, FIRE, FUMBLE, IGNORE COVER, IGNORE LONG RANGE</characteristic>
             <characteristic name="Rules" typeId="87f0-637b-734a-22eb">**Liquid Fire**: If the Success Roll for a Ranged Attack made with an Incendiary Grenade is a Critical Success then the Injury Roll for the attack has the IGNORE ARMOUR Keyword</characteristic>
           </characteristics>
         </profile>
@@ -440,6 +443,7 @@
         <infoLink name="Assault" id="82b5-eee0-e7ac-16e6" hidden="false" type="rule" targetId="3136-7aab-4bde-9583"/>
         <infoLink name="Ignore [Modifier]" id="6245-96bf-d587-4540" hidden="false" type="rule" targetId="fd2f-4a14-7db4-8ec9"/>
         <infoLink name="Fire" id="37b9-d1d6-a35a-94a7" hidden="false" type="rule" targetId="3f12-9eb3-07f7-03bb"/>
+        <infoLink name="Fumble" id="fbca-52eb-8387-4eaf" hidden="false" type="rule" targetId="9320-a2f4-d0ff-4201"/>
         <infoLink name="Ignore Armour" id="76f1-5918-c91c-83dd" hidden="false" type="rule" targetId="f745-3388-e51a-0637"/>
         <infoLink name="+/- Injury Dice" id="5e46-4c0b-8dbb-889c" hidden="false" type="rule" targetId="9880-1ec6-9767-4698"/>
       </infoLinks>
