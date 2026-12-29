@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="707d-5bdf-586e-f704" name="New Antioch" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="10" revision="19" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="707d-5bdf-586e-f704" name="New Antioch" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="10" revision="20" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Weapons" id="24ae-224b-0680-a9bd" hidden="false" collapsible="false">
       <constraints>
@@ -4416,8 +4416,8 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
         <profile name="Engineer" typeId="b3af-94f9-2e35-d1c5" typeName="Unit" hidden="false" id="7b50-3c72-1794-64bb">
           <characteristics>
             <characteristic name="Movement" typeId="b725-e0a4-16ae-8df2">6&quot;/Infantry</characteristic>
-            <characteristic name="Ranged" typeId="1a4f-d2cd-c405-6200">+0 Dice</characteristic>
-            <characteristic name="Melee" typeId="12e8-ff8c-c933-9eb5">+1 Dice</characteristic>
+            <characteristic name="Ranged" typeId="1a4f-d2cd-c405-6200">+1 Dice</characteristic>
+            <characteristic name="Melee" typeId="12e8-ff8c-c933-9eb5">+0 Dice</characteristic>
             <characteristic name="Armour" typeId="5de9-d70e-9021-6f71">-2</characteristic>
             <characteristic name="Base" typeId="73ae-cc17-596e-0481">25mm</characteristic>
           </characteristics>
@@ -4477,7 +4477,7 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
         </profile>
         <profile name="Defuse Mine" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="2aa0-f08e-8ff5-a137">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When you move a Combat Engineer into contact with a Marker or terrain piece with the MINED Keyword, you can say the Combat Engineer will halt and try to defuse the mine before it detonates. If you do so, take a Risky Success Roll for the model. If the roll is a Failure, the mine detonates anyway and the Combat Engineer’s Activation ends. If the roll is a Success or a Critical Success, the mine does not detonate and the Marker or terrain piece loses the MINED Keyword. A model that sets a mine on a terrain piece can defuse the mine automatically if it moves into contact with the terrain piece (do not take a Risky Success Roll).</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When a Combat Engineer reaches a marker or terrain piece with MINED, they may stop and take a Risky Success Roll. On a Success or Critical Success, remove MINED from the marker or terrain piece.</characteristic>
           </characteristics>
         </profile>
         <profile name="Battlefield Demolition" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="f039-f03d-2c1c-4d58">
