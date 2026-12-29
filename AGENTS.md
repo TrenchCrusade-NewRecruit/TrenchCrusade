@@ -4,19 +4,36 @@
 
 Before changing roster legality, verify the current official rules. The official Rules page and PDFs take priority over existing catalogue behaviour, issues, or community interpretation.
 
-- [Official Rules page](https://www.trenchcrusade.com/rules/)
-- [Digital Rulebook 1.0.2 (PDF)](https://www.trenchcrusade.com/app/uploads/2026/09/Trench-Crusade-Digital-Rulebook.pdf)
-- [Warbands of Trench Crusade 1.0.2 (PDF)](https://www.trenchcrusade.com/app/uploads/2026/09/Warbands-of-Trench-Crusade.pdf)
+- [Official Rules and Compendiums page](https://www.trenchcrusade.com/the-game/#trenchcrusaderules)
+- [Digital Rulebook 1.1 (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/Trench-Crusade-Digital-Rulebook.pdf)
 
-The PDFs are free to download but must not be committed. Download a dated local copy only when research requires it.
+Use the Digital Rulebook for shared rules, Battlekit, and campaigns. Use the relevant compendium for roster lists, faction rules, and variants. The separate compendiums replace the combined Warbands of Trench Crusade 1.0.2 PDF.
 
-## Additional warbands
+The PDFs are free to download but must not be committed. Download a dated local copy only when research requires it. Local snapshots for the 1.1 migration can be kept under `.research/rules-1.1/YYYY-MM-DD/`.
 
-- **New Antioch – Prussian Stoßtruppen:** [compendium PDF](https://www.trenchcrusade.com/app/uploads/2026/02/Prussian-Stosstruppen-Warband.pdf).
-- **Procession of the Sacred Affliction:** [compendium PDF](https://www.trenchcrusade.com/app/uploads/2026/09/Procession-of-the-Sacred-Affliction-Warband.pdf).
-- **Heretic Naval Raiders:** [compendium PDF](https://www.trenchcrusade.com/app/uploads/2026/09/Heretic-Naval-Raiders-Warband.pdf).
-- **New Antioch – The Red Brigade:** [compendium PDF](https://www.trenchcrusade.com/app/uploads/2026/05/The-Red-Brigade-1.0.2.pdf).
-- **The Black Grail – The Great Hunger:** [compendium PDF](https://www.trenchcrusade.com/app/uploads/2026/05/The-Great-Hunger-1.0.2.pdf).
+## Warband and mercenary compendiums
+
+- [The Principality of New Antioch (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/The-Principality-of-New-Antioch-Compendium.pdf)
+- [Free State of Prussia (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/Free-State-of-Prussia-Compendium.pdf), previously Prussian Stoßtruppen
+- [The Red Brigade 1.0.2 (PDF)](https://www.trenchcrusade.com/app/uploads/2026/05/The-Red-Brigade-1.0.2.pdf)
+- [Trench Pilgrims (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/Trench-Pilgrims-Compendium.pdf)
+- [Procession of the Sacred Affliction (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/Procession-of-the-Sacred-Affliction-Compendium.pdf)
+- [The Sultanate of the Iron Wall (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/The-Sultanate-of-the-Iron-Wall-Compendium.pdf)
+- [Heretic Legions (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/Heretic-Legions-Compendium.pdf)
+- [Heretic Naval Raiders (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/Heretic-Naval-Raiders-Compendium.pdf)
+- [The Cult of the Black Grail (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/The-Cult-of-the-Black-Grail-Compendium.pdf)
+- [The Great Hunger 1.0.2 (PDF)](https://www.trenchcrusade.com/app/uploads/2026/05/The-Great-Hunger-1.0.2.pdf)
+- [The Court of the Seven-Headed Serpent (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/The-Court-of-the-Seven-Headed-Serpent-Compendium.pdf)
+- [Mercenaries (PDF)](https://www.trenchcrusade.com/app/uploads/2026/12/Mercenaries-Compendium.pdf)
+
+The official page still lists The Red Brigade and The Great Hunger as 1.0.2. The Red Brigade PDF itself says `ver 1.5` on its cover. Check the linked PDFs alongside their parent faction compendiums and the current Digital Rulebook when reviewing either variant.
+
+For Carcass Front campaign rules, also check the [Carcass Front Rules Commentaries (PDF)](https://www.trenchcrusade.com/app/uploads/2026/11/Carcass-Front-Rules-Commentaries.pdf) and [Carcass Front Errata (PDF)](https://www.trenchcrusade.com/app/uploads/2026/11/Carcass-Front-Errata.pdf).
+
+## 1.1 change references
+
+- [What’s new in the Trench Crusade Rulebook](https://www.trenchcrusade.com/news/whats-new-in-the-trench-crusade-rulebook/) explains the publisher’s move to separate compendiums for warband variants.
+- [1.0.2 to 1.1 Community Changelog, v2 (PDF)](https://atrollinthetrenches.com/wp-content/uploads/2026/12/trench-crusade-v1.1-community-changelog-v2-1.pdf), dated December 17, 2026, covers the core rules, Battlekit, factions and variants, mercenaries, and campaigns. Use it to find candidate changes and verify each against the current official PDF and page before editing.
 
 ## New Recruit implementation references
 
