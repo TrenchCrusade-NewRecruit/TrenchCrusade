@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="20" revision="21" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="22" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Equipment" id="6fa6-9678-f5af-3bf2" hidden="false">
       <selectionEntries>
@@ -1618,12 +1618,13 @@ Once a Ranged Attack has been made with this weapon, It cannot be used again.</c
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Alaybozan" hidden="true" id="4f0f-a0cf-e8e8-b332" sortIndex="2">
               <costs>
-                <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="9"/>
+                <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="10"/>
                 <cost name="Glory Points" typeId="f3bb-a7e6-d476-f60b" value="0"/>
               </costs>
               <infoLinks>
                 <infoLink name="Alaybozan" id="b058-5dbb-313e-4fb7" hidden="false" type="profile" targetId="6dbb-ba95-c903-3c8c"/>
                 <infoLink name="Shrapnel" id="ffe3-d939-b26b-f9ab" hidden="false" type="rule" targetId="200f-a7a6-f8a7-8232"/>
+                <infoLink name="Shotgun" id="5256-2e34-ed17-4c06" hidden="false" type="rule" targetId="d313-4a6e-389b-eb38"/>
               </infoLinks>
               <modifiers>
                 <modifier type="set" value="false" field="hidden">
