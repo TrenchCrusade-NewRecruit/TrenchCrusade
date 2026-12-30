@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="23" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="24" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Weapons" id="43b1-aa6a-2357-1613" hidden="false" collapsible="false">
       <constraints>
@@ -2807,9 +2807,14 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
             </modifier>
           </modifiers>
         </profile>
+        <profile name="Path of Righteousness" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="0e4e-7bb0-597a-a996">
+          <characteristics>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Friendly models with the PILGRIM Keyword in a Warband that includes a friendly Castigator may ignore the PILGRIM requirement to end a Dash move as close as possible to an enemy model.</characteristic>
+          </characteristics>
+        </profile>
         <profile name="Whip of God" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="3334-ac1d-eda1-a0e1">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Unlike other models, a Castigator is allowed to attack friendly models with melee attacks within 1”. They can do this without declaring a charge. Each time the Castigator takes a friendly model Out of Action with a melee attack, set a die aside in a pool as the act of piety inspires the troops. The next time your warband makes a Morale roll, add an amount of +DICE to that roll equal to the amount of dice in the pool and empty it.</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When a Castigator makes a Melee Attack, it can target a friendly model within 1” and may apply -1 INJURY DICE to the Injury Roll. Set aside one D6 each time the Castigator takes a friendly model Out of Action with a Melee Attack. On the next Morale Check the Castigator’s Warband is forced to make, add +1 DICE for each D6 set aside, then discard those dice.</characteristic>
           </characteristics>
         </profile>
         <profile name="Enforced Orthodoxy" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="9a0d-9964-aee2-78c4">
