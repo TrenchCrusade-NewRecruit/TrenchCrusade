@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="26" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="27" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Weapons" id="43b1-aa6a-2357-1613" hidden="false" collapsible="false">
       <constraints>
@@ -1384,7 +1384,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="f90e-171a-4ca6-3845">1-Handed</characteristic>
                 <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">Melee</characteristic>
-                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 DICE, DEADLY, RISKY, HEAVY</characteristic>
+                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 DICE, DEADLY, HEAVY, INNATE, RISKY</characteristic>
                 <characteristic name="Rules" typeId="87f0-637b-734a-22eb"/>
               </characteristics>
             </profile>
@@ -1402,8 +1402,8 @@ Additionally, a friendly model in base to base contact with a model equipped wit
             <profile name="Trench Mortar" typeId="090c-b12e-592a-9874" typeName="Weapon" hidden="false" id="5cef-9bbb-5aa1-f6f9">
               <characteristics>
                 <characteristic name="Type" typeId="f90e-171a-4ca6-3845">2-Handed</characteristic>
-                <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">48&quot;</characteristic>
-                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, BLAST 3&apos;&apos;, FIRE, HEAVY, IGNORE COVER, SCATTER</characteristic>
+                <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">6&quot;–36&quot;</characteristic>
+                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, BLAST 3&quot;, FIRE, HEAVY, IGNORE COVER, INNATE, SCATTER</characteristic>
                 <characteristic name="Rules" typeId="87f0-637b-734a-22eb">High Trajectory: When a Trench Mortar is used to make a Ranged Attack, the target model (or target point, if targeting a point on the ground) cannot be within 6&quot; of the attacking model. Note that if the attack Scatters it may end up landing within 6&quot; of the attacking model.</characteristic>
               </characteristics>
             </profile>
@@ -1436,7 +1436,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="f90e-171a-4ca6-3845">2-Handed</characteristic>
                 <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">6&apos;&apos;</characteristic>
-                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">GAS, IGNORE ARMOUR, RELOAD</characteristic>
+                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">GAS, IGNORE ARMOUR, INNATE, RELOAD</characteristic>
                 <characteristic name="Rules" typeId="87f0-637b-734a-22eb">Cloud of Gas: When you take a Shoot ACTION with this model, instead of making a Ranged Attack, you can unleash a cloud of gas. If you do so, do not make a Success Roll. Instead, all other models within 6” of the model using the Gas Censer are hit, and an Injury Roll must be made for each one. Note that the attack hits all models, friend or foe, apart from the model making the attack, regardless of Line of Sight.</characteristic>
               </characteristics>
             </profile>
@@ -1467,7 +1467,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="f90e-171a-4ca6-3845">2-Handed</characteristic>
                 <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">48&quot;</characteristic>
-                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, AUTOMATIC 3, HEAVY</characteristic>
+                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, AUTOMATIC 3, HEAVY, INNATE</characteristic>
                 <characteristic name="Rules" typeId="87f0-637b-734a-22eb">-</characteristic>
               </characteristics>
             </profile>
@@ -1475,7 +1475,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="f90e-171a-4ca6-3845">2-Handed</characteristic>
                 <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">48&quot;</characteristic>
-                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, AUTOMATIC 5, HEAVY, RELOAD, RISKY</characteristic>
+                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, AUTOMATIC 5, HEAVY, INNATE, RELOAD, RISKY</characteristic>
                 <characteristic name="Rules" typeId="87f0-637b-734a-22eb">Full Auto: Each time you take a Shoot ACTION with an Autocannon, you must choose to either fire it using the Bursts Weapon Profile or the Full Auto Weapons Profile.</characteristic>
               </characteristics>
             </profile>
@@ -1550,9 +1550,9 @@ Additionally, a friendly model in base to base contact with a model equipped wit
           <profiles>
             <profile name="Gas Filters" typeId="7079-589c-df69-fa7e" typeName="Battlekit" hidden="false" id="69ba-974b-0e6f-7391">
               <characteristics>
-                <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Special</characteristic>
+                <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Equipment</characteristic>
                 <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">NEGATE GAS</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE, NEGATE GAS</characteristic>
                 <characteristic name="Rules" typeId="4834-43a9-1c93-9062">-</characteristic>
               </characteristics>
             </profile>
@@ -1577,7 +1577,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Special</characteristic>
                 <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">-</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE</characteristic>
                 <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Advanced Design: When you take a Dash ACTION with this Anchorite Shrine, you can choose to add +2 DICE to the Risky Success Roll. If you do so, you must place 1 BLOOD MARKER next to the model</characteristic>
               </characteristics>
             </profile>
@@ -1596,7 +1596,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Special</characteristic>
                 <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">-</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE</characteristic>
                 <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Divine Accuracy: Add +1 DICE to the Ranged Characteristic of this Anchorite Shrine.</characteristic>
               </characteristics>
             </profile>
@@ -1624,7 +1624,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Special</characteristic>
                 <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">-</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE</characteristic>
                 <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Impossible to Stop: Enemy models are not allowed to make a Melee Attack when a Grand Anchorite Shrine that is within 1&quot; of them retreats. In addition, a Grand Anchorite Shrine can take a Move or Charge ACTION if it starts within 1&quot; of any enemy models.</characteristic>
               </characteristics>
             </profile>
@@ -1651,7 +1651,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Special</characteristic>
                 <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">-</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE</characteristic>
                 <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Cower Before The Lord: An enemy model that does not have the FEAR keyword and that starts an Activation within 1&quot; of this Anchorite Shrine must take a Retreat ACTION as part of the Activation. It cannot take any ACTION that require a Risky Success Roll while it is within 1&quot; of this Anchorite Shrine.</characteristic>
               </characteristics>
             </profile>
@@ -1670,8 +1670,8 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Special</characteristic>
                 <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">-</characteristic>
-                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Manifold Blessings: A Hallowed Anchorite Shrine can be promoted to ELITE status in the Promotions &amp; Experience Step of the Campaign Phase.</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE</characteristic>
+                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Manifold Blessings: This Shrine loses UNPROMOTABLE and can be promoted to ELITE during the campaign’s Promotions &amp; Experience Step.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1697,7 +1697,7 @@ Additionally, a friendly model in base to base contact with a model equipped wit
               <characteristics>
                 <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Special</characteristic>
                 <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">-</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE</characteristic>
                 <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Grind to Dust ACTION: This Anchorite Shrine can take a Grind to Dust ACTION. If it does so, it makes a Melee Attack but must target an enemy model within 1&quot; that is Down and is mounted on a base that is 32mm or smaller. The attack does not use a Melee Weapon.</characteristic>
               </characteristics>
             </profile>
@@ -3619,13 +3619,13 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
           <characteristics>
             <characteristic name="Type" typeId="f90e-171a-4ca6-3845">1-Handed</characteristic>
             <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">Melee</characteristic>
-            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, RISKY</characteristic>
+            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+1 INJURY DICE, INNATE, RISKY</characteristic>
             <characteristic name="Rules" typeId="87f0-637b-734a-22eb"/>
           </characteristics>
         </profile>
         <profile name="Broken on the Wheel" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="ca00-3c87-ba97-103d">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Broken on the Wheel: At the start of each game, before deployment, you can say that one Trench Pilgrim or Ecclesiastic Prisoner will be broken on the wheel to show their piety and devotion. The model you choose is permanently removed from your Warband, but in a campaign you can redistribute their Battlekit to other models that would be allowed to have it in the following Quartermaster Step. Injuries that would be inflicted on the Anchorite Shrine are instead inflicted on its unfortunate victim, until the victim finally passes away. This is represented by the following special rules, which apply to the Anchorite Shrine until it suffers an Out of Action result on the Injury Table:
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Broken on the Wheel: At the start of each game, before deployment, you can say that one Trench Pilgrim or Ecclesiastic Prisoner will be broken on the wheel to show their piety and devotion. The model you choose is permanently removed from your Warband, but in a campaign you can add their Battlekit to your Warband’s Arsenal. Injuries that would be inflicted on the Anchorite Shrine are instead inflicted on its unfortunate victim, until the victim finally passes away. This is represented by the following special rules, which apply to the Anchorite Shrine until it suffers an Out of Action result on the Injury Table:
 * It has an Armour Characteristic of 0 and does not have the NEGATE SHRAPNEL and TOUGH Keywords.
 * It treats Down results as Minor Hit results.
 * The first time the Anchorite Shrine suffers an Out of Action result on the Injury Table, it is treated as a No Effect result.
@@ -3639,10 +3639,17 @@ When this happens, any BLOOD MARKERS on the Anchorite Shrine are removed, and f
             </modifier>
           </modifiers>
         </profile>
-        <profile name="Symphony of Slaughter" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="c845-81eb-cd8e-9498">
+        <profile name="Unpromotable" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="411b-af2b-6e8f-54d8">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">An Anchorite Shrine is armed with two 1-Handed Melee Weapons (the Catherine Wheel and Bonebreaker Mace). When it makes a Melee Attack, it can either attack once using either its Catherine Wheel or the Bonebreaker Mace, or twice, first with the Catherine Wheel and second with its Bonebreaker Mace (the Off-Hand Weapon modifier applies to the attack made with the Bonebreaker Mace).</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">This model cannot be promoted to ELITE status.</characteristic>
           </characteristics>
+          <modifiers>
+            <modifier type="set" value="true" field="hidden">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="self" childId="07cd-fdf6-9ff2-7873" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </profile>
       </profiles>
       <constraints>
@@ -3765,7 +3772,7 @@ When this happens, any BLOOD MARKERS on the Anchorite Shrine are removed, and f
                 </profile>
                 <profile name="Anchorite Cloister" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="9f25-99b2-4762-022e">
                   <characteristics>
-                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A War Pilgrimage of Saint Methodius Warband may include up to two Anchorite Shrines.</characteristic>
+                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A War Pilgrimage of Saint Methodius Warband may include up to two Anchorite Shrines. Its Anchorite Shrines may ignore the PILGRIM requirement to end a Dash move as close as possible to an enemy model visible at the start of the move.</characteristic>
                   </characteristics>
                 </profile>
                 <profile name="Communicant Heresy" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="992f-94f7-30a3-0b0b">
@@ -3775,7 +3782,7 @@ When this happens, any BLOOD MARKERS on the Anchorite Shrine are removed, and f
                 </profile>
                 <profile name="Anchorite Armoury" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="2287-33e5-5788-b99c">
                   <characteristics>
-                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Anchorite Shrines in a War Pilgrimage of Saint Methodius Warband have a Ranged Characteristic of +0 DICE instead of -, and can have Anchorite Ranged Weapons and Anchorite Battlekit from the War Pilgrimage of Saint Methodius Armoury.</characteristic>
+                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Saint Methodius Anchorite Shrines have a Ranged Characteristic of +0 DICE and can use the Anchorite Ranged Weapons and Anchorite Battlekit from their variant armoury. When recruiting the Shrine, you can replace its Catherine Wheel with one of those ranged weapons. The Shrine uses these ranged weapons as 1-Handed weapons. All of its Battlekit gains INNATE.</characteristic>
                   </characteristics>
                 </profile>
                 <profile name="Followers of St. Methodius" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="b02a-d2c2-0e43-04dc">
