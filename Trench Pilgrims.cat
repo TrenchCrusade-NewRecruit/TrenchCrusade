@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="24" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="25" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Weapons" id="43b1-aa6a-2357-1613" hidden="false" collapsible="false">
       <constraints>
@@ -308,16 +308,11 @@
           </costs>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition type="instanceOf" value="1" field="selections" scope="model" childId="d21f-81f7-cf6f-690e" shared="true"/>
-                    <condition type="instanceOf" value="1" field="selections" scope="model" childId="f28e-7b89-120d-f905" shared="true">
-                      <comment>They got one for free</comment>
-                    </condition>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="model" childId="f28e-7b89-120d-f905" shared="true">
+                  <comment>They got one for free</comment>
+                </condition>
+              </conditions>
             </modifier>
           </modifiers>
         </entryLink>
@@ -3078,7 +3073,7 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
       <profiles>
         <profile name="Bodyguard" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="b241-36e1-f345-a731">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">If a friendly PILGRIM model within 1&quot; of a Communicant is hit by a Ranged Attack or Melee Attack, you can say that the Communicant will take the hit. If you do so, make an Injury Roll for the Communicant instead of the original target. This ability cannot be used against attacks that have the BLAST Keyword.</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When a friendly PILGRIM model within 1&quot; of a Communicant is hit by a Ranged Attack or Melee Attack, the Communicant can take the hit instead. Make the Injury Roll for the Communicant when it does. Bodyguard cannot be used against an attack that would hit several models at once. This includes attacks with BLAST and attacks made with a Flame Cannon.</characteristic>
           </characteristics>
         </profile>
         <profile name="Communicant" typeId="b3af-94f9-2e35-d1c5" typeName="Unit" hidden="false" id="53e3-a873-a192-6a91">
@@ -3133,9 +3128,12 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
             </modifier>
           </modifiers>
         </profile>
-        <profile name="The Communicant Cross" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="d090-0fbb-4251-618c">
+        <profile name="Communicant Cross" typeId="7079-589c-df69-fa7e" typeName="Battlekit" hidden="false" id="d090-0fbb-4251-618c">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A sacred cross is nailed on the face of the Communicant. This counts as an Iron Capirote, Combat Helmet and a Gas Mask (Immune to SHRAPNEL, GAS, and FEAR).</characteristic>
+            <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Equipment</characteristic>
+            <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
+            <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE, NEGATE FEAR, NEGATE GAS, NEGATE SHRAPNEL</characteristic>
+            <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Headgear.</characteristic>
           </characteristics>
         </profile>
       </profiles>
