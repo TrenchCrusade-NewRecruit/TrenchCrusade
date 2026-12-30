@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="23" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="24" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Equipment" id="6fa6-9678-f5af-3bf2" hidden="false">
       <selectionEntries>
@@ -4681,9 +4681,9 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
             </modifierGroup>
           </modifierGroups>
         </profile>
-        <profile name="Counter-Charge" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="1061-0baf-c232-c9a3">
+        <profile name="Mehterân" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="1061-0baf-c232-c9a3">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">If the first ACTION a Janissary makes during their Activation is a Charge, they can add +1 DICE to their subsequent Melee Attack ACTIONS during this Activation</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When this model takes a Dash ACTION within 4&quot; of a friendly model with a Musical Instrument, add +1 DICE to its Risky Success Roll. This stacks with Fanfare for a total of +2 DICE.</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
@@ -4696,6 +4696,18 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
+            </modifier>
+          </modifiers>
+        </profile>
+        <profile name="Counter-Charge" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="true" id="48cb-63ad-c5cf-e527">
+          <characteristics>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Add +1 DICE to a Dervish’s Melee Attacks if it took a Charge ACTION earlier in the same Activation.</characteristic>
+          </characteristics>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="roster" childId="cd91-f171-98d6-423e" shared="true" includeChildSelections="true"/>
+              </conditions>
             </modifier>
           </modifiers>
         </profile>
@@ -5184,6 +5196,18 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
             </modifier>
           </modifiers>
         </profile>
+        <profile name="Rapid Redeployment" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="true" id="4364-815a-fbcc-d1d1">
+          <characteristics>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">After both warbands finish deploying and before any Infiltrators deploy, you may redeploy one friendly model using the scenario’s Deployment rules.</characteristic>
+          </characteristics>
+          <modifiers>
+            <modifier type="set" value="false" field="hidden">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="roster" childId="6032-5543-8548-b9ac" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </profile>
       </profiles>
       <entryLinks>
         <entryLink import="true" name="Weapons" hidden="false" id="0a18-7804-1854-e937" type="selectionEntryGroup" targetId="66f4-68d9-e3c5-f1f2" sortIndex="3"/>
@@ -5203,6 +5227,16 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
       <infoLinks>
         <infoLink name="Tough" id="933f-f858-b8f9-2bcc" hidden="false" type="rule" targetId="3c75-701d-e708-1438"/>
         <infoLink name="Leader" id="76a5-f7d4-5385-919a" hidden="false" type="rule" targetId="9130-09e0-3351-8c4c"/>
+        <infoLink name="Strong" id="b273-0f38-c57d-e380" hidden="true" type="rule" targetId="6297-d0e0-1935-5cfd">
+          <modifiers>
+            <modifier type="set" value="false" field="hidden">
+              <conditions>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="7091-3f28-368f-eace" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="5df2-4c17-7c8c-4f1e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <costs>
         <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="70"/>
@@ -5217,22 +5251,39 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
           <modifiers>
             <modifier type="set" value="Silahdar" field="name"/>
             <modifier type="set" value="Silahdar" field="name" affects="profiles.Unit"/>
-            <modifier type="add" value="afcc-5f24-1c7c-63c4" field="category"/>
           </modifiers>
           <conditions>
             <condition type="atLeast" value="1" field="selections" scope="roster" childId="6032-5543-8548-b9ac" shared="true" includeChildSelections="true"/>
           </conditions>
           <comment>Iron Wall</comment>
         </modifierGroup>
+        <modifierGroup type="and">
+          <modifiers>
+            <modifier type="set" value="75" field="8d43-33fd-332d-17a6"/>
+            <modifier type="add" value="afcc-5f24-1c7c-63c4" field="category"/>
+          </modifiers>
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="7091-3f28-368f-eace" shared="true" includeChildSelections="true" includeChildForces="true"/>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="5df2-4c17-7c8c-4f1e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifierGroup>
       </modifierGroups>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Janissary Veteran" hidden="false" id="3fdd-747a-7297-115a" sortIndex="2">
           <costs>
-            <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="10"/>
+            <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="5"/>
             <cost name="Glory Points" typeId="f3bb-a7e6-d476-f60b" value="0"/>
           </costs>
           <infoLinks>
-            <infoLink name="Strong" id="b4df-0396-472a-f919" hidden="false" type="rule" targetId="6297-d0e0-1935-5cfd"/>
+            <infoLink name="Strong" id="b4df-0396-472a-f919" hidden="true" type="rule" targetId="6297-d0e0-1935-5cfd">
+              <modifiers>
+                <modifier type="set" value="false" field="hidden">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="5df2-4c17-7c8c-4f1e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </infoLink>
           </infoLinks>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3298-41bc-1cf3-7dfb"/>
@@ -5240,13 +5291,39 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
           <profiles>
             <profile name="Janissary Veteran" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="8f21-dc64-88f6-1183">
               <characteristics>
-                <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">You can make the Yüzbaşı a Janissary Veteran with the STRONG Keyword and the Janissary Counter-Charge ability at a cost of +10 Ducats.</characteristic>
+                <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">The model gains the Mehterân ability.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier type="set" value="You can make the Yüzbaşı a Janissary Veteran with the STRONG Keyword and the Janissary Counter-Charge ability at a cost of +10 Ducats." field="2ecd-b4ff-9e78-a8e2">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="5df2-4c17-7c8c-4f1e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
-            <profile name="Counter-Charge" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="0561-6d7c-1c61-ecb5" noindex="false">
+            <profile name="Mehterân" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="20e5-e861-5201-76e4">
+              <characteristics>
+                <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When this model takes a Dash ACTION within 4&quot; of a friendly model with a Musical Instrument, add +1 DICE to its Risky Success Roll. This stacks with Fanfare for a total of +2 DICE.</characteristic>
+              </characteristics>
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="5df2-4c17-7c8c-4f1e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </profile>
+            <profile name="Counter-Charge" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="true" id="0561-6d7c-1c61-ecb5">
               <characteristics>
                 <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">If the first ACTION a Yüzbaşı makes during their Activation is a Charge, add +1 DICE to Melee Attacks made by the Yüzbaşı for the rest of the Activation.</characteristic>
               </characteristics>
+              <modifiers>
+                <modifier type="set" value="false" field="hidden">
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="5df2-4c17-7c8c-4f1e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </profile>
           </profiles>
           <modifiers>
@@ -5256,13 +5333,19 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
               </conditions>
               <comment>Hide normal training for Nomads</comment>
             </modifier>
-            <modifier type="add" value="afcc-5f24-1c7c-63c4" field="category" scope="model">
-              <comment>Required to not break weapon logic</comment>
-            </modifier>
           </modifiers>
-          <categoryLinks>
-            <categoryLink targetId="afcc-5f24-1c7c-63c4" id="2e38-cf25-f46d-ddf7" primary="false" name="Strong"/>
-          </categoryLinks>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifiers>
+                <modifier type="set" value="10" field="8d43-33fd-332d-17a6"/>
+                <modifier type="add" value="afcc-5f24-1c7c-63c4" field="category" scope="model"/>
+              </modifiers>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="roster" childId="5df2-4c17-7c8c-4f1e" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+              <comment>Ghazi veteran training</comment>
+            </modifierGroup>
+          </modifierGroups>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Akinji-Bey" hidden="true" id="a0bc-2879-6cde-b11f" sortIndex="3">
           <profiles>
@@ -5889,8 +5972,7 @@ In addition when this unit take the Retreat Action, Melee Attack Success Roll ma
                 </profile>
                 <profile name="Dervishes" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="f746-9b9f-f2d6-3fb4">
                   <characteristics>
-                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Fida’i of Alamut Warband can include 0-4 Dervishes. The Dervishes use the Janissaries Warband Entry, but cannot wear Reinforced Armour and replace the STRONG Keyword with the IGNORE OFF-HAND WEAPON Keyword and the Whirling Dervish ability:
-* Whirling Dervish: The ritual dance of these Dervishes is hypnotic to witness, and it is as graceful as it is deadly. Add -1 DICE to the Success Rolls for Ranged Attacks that target a Dervish.</characteristic>
+                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">An Assassins of Alamut warband can include up to four Dervishes. They use the Janissary Warband Entry, cannot wear Reinforced Armour, and replace STRONG with IGNORE OFF-HAND WEAPON, Counter-Charge, and Whirling Dervishes. Counter-Charge: Add +1 DICE to a Dervish’s Melee Attacks if it took a Charge ACTION earlier in the same Activation. Whirling Dervishes: Add -1 DICE to the Success Roll for Ranged Attacks targeting a Dervish.</characteristic>
                   </characteristics>
                 </profile>
                 <profile name="Flock of Assassins" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="3ea0-723a-8a8b-5530">
@@ -6616,7 +6698,7 @@ In addition when this unit take the Retreat Action, Melee Attack Success Roll ma
                 </profile>
                 <profile name="Silahdar" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="d153-7f3f-41c6-d3b9">
                   <characteristics>
-                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">The commanders of the Iron Wall’s units come from the personal bodyguards of the Sultan known as Silahdar. A Defenders of the Iron Wall Warband must include 1 Silahdar. The Silahdar uses the Yüzbaşı Warband Entry, except that it replaces the Mubarizun ability with the STRONG Keyword, and they can have an Alaybozan from the Iron Sultanate Armoury (▶ see the Iron Sultanate Battlekit ), and an Anqā Guard and Explosive Charges from the Defenders of the Iron Wall Armoury (▶ see Defenders of the Iron Wall Warband Armoury), at the indicated cost in ducats for each piece of Battlekit that is taken.</characteristic>
+                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Defenders of the Iron Wall warband must include one Silahdar. It uses the Yüzbaşı Warband Entry, replaces Mubarizun with Rapid Redeployment, and can purchase an Alaybozan, Anqā Guard, or Explosive Charges at their listed prices. Rapid Redeployment: After both warbands finish deploying and before any Infiltrators deploy, you may redeploy one friendly model using the scenario’s Deployment rules.</characteristic>
                   </characteristics>
                 </profile>
                 <profile name="Sapper Corps" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="b1c7-e723-e5f9-9cc6">
