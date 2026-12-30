@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="25" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="d54d-055d-bbc0-a20f" name="Trench Pilgrims" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="8" revision="26" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Weapons" id="43b1-aa6a-2357-1613" hidden="false" collapsible="false">
       <constraints>
@@ -3324,6 +3324,11 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Ecclesiastic Prisoner" hidden="false" id="a43e-f0e1-fb97-0291">
       <profiles>
+        <profile name="Awaited" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="8cbd-7395-617e-ef28">
+          <characteristics>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Prisoner taken Out of Action when its Martyrdom Device is triggered does not count towards the number of models Out of Action for Morale Checks.</characteristic>
+          </characteristics>
+        </profile>
         <profile name="Ecclesiastic Prisoner" typeId="b3af-94f9-2e35-d1c5" typeName="Unit" hidden="false" id="bf78-c847-c302-fec0">
           <characteristics>
             <characteristic name="Movement" typeId="b725-e0a4-16ae-8df2">6&quot;/Infantry</characteristic>
@@ -3333,20 +3338,22 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
             <characteristic name="Base" typeId="73ae-cc17-596e-0481">25mm</characteristic>
           </characteristics>
         </profile>
-        <profile name="Feeble Flailing " typeId="090c-b12e-592a-9874" typeName="Weapon" hidden="false" id="15f9-b36f-a952-7abe">
+        <profile name="Feeble Flailing" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="15f9-b36f-a952-7abe">
           <characteristics>
-            <characteristic name="Type" typeId="f90e-171a-4ca6-3845">Special</characteristic>
-            <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">Melee</characteristic>
-            <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">-</characteristic>
-            <characteristic typeId="87f0-637b-734a-22eb" name="Rules"/>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">An Ecclesiastic Prisoner can make a Melee Attack without a Melee Weapon. Apply -1 DICE to the Success Roll when it does so.</characteristic>
           </characteristics>
         </profile>
         <profile name="Mad Dash" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="f345-3b64-dcf0-4daf">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Ecclesiastic Prisoner can add +1 DICE to their Dash ACTION</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Add +1 DICE to the Risky Success Roll when this model takes a Dash ACTION.</characteristic>
           </characteristics>
         </profile>
       </profiles>
+      <rules>
+        <rule name="Unpromotable" id="4fde-8940-6734-038b" hidden="false">
+          <description>This model cannot be promoted to ELITE status.</description>
+        </rule>
+      </rules>
       <categoryLinks>
         <categoryLink targetId="afb7-d895-f4b4-73f3" id="fb76-ea55-374a-3ab2" primary="false" name="Pilgrim"/>
         <categoryLink targetId="bd43-ddb1-262d-4489" id="3ad1-f051-ab06-60d1" primary="true" name="Troop"/>
@@ -3354,30 +3361,23 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Martyrdom Device" hidden="false" id="e69f-0453-287c-25ce" sortIndex="2">
           <costs>
-            <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="35"/>
+            <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="25"/>
             <cost name="Glory Points" typeId="f3bb-a7e6-d476-f60b" value="0"/>
           </costs>
           <infoLinks>
             <infoLink name="Consumable" id="ca1a-49a3-8e59-d678" hidden="false" type="rule" targetId="e98d-4bd1-3870-27b9"/>
           </infoLinks>
           <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a6a4-d7af-da40-a303" includeChildSelections="false"/>
             <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="ee95-919c-30a1-c8bc" includeChildSelections="true"/>
           </constraints>
           <profiles>
-            <profile name=" Awaited" typeId="7079-589c-df69-fa7e" typeName="Battlekit" hidden="false" id="8cbd-7395-617e-ef28">
-              <characteristics>
-                <characteristic typeId="3f15-74a1-4d35-3642" name="Type"/>
-                <characteristic typeId="2b32-2f45-9c06-7a77" name="Range"/>
-                <characteristic typeId="5093-5528-b08f-1496" name="Keywords"/>
-                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">If the Ecclesiastic Prisoner is taken Out of Action by its Martyrdom Device, it does not count as being Out of Action for any rules related to Morale.</characteristic>
-              </characteristics>
-            </profile>
             <profile name="Martyrdom Device" typeId="7079-589c-df69-fa7e" typeName="Battlekit" hidden="false" id="4283-0424-9334-02b2">
               <characteristics>
-                <characteristic name="Type" typeId="3f15-74a1-4d35-3642"/>
-                <characteristic name="Range" typeId="2b32-2f45-9c06-7a77"/>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496"/>
-                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">An Ecclesiastic Prisoner with a Martyrdom Device can take a Trigger Martyrdom Device ACTION. If they do so, the Martyrdom Device detonates and cannot be used again. When Martyrdom Device detonates, make an Injury Roll for all models within 3&quot; of the Ecclesiastic Prisoner (friend or foe, including the Ecclesiastic Prisoner). Make the Injury Roll for the Ecclesiastic Prisoner by rolling 4D6 and adding all 4 dice together, and add +1 INJURY DICE to the Injury Rolls for other models that are within 1&quot; of the Ecclesiastic Prisoner. If an Ecclesiastic Prisoner detonates their Martyrdom Device and survives the game, you must either buy them a new Martyrdom Device for 25 ducats, or use them without one.</characteristic>
+                <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Equipment</characteristic>
+                <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">BLAST 3&quot;, CONSUMABLE, SHRAPNEL</characteristic>
+                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Detonate ACTION: A Prisoner can use its Martyrdom Device once. The attack hits all other models (friendly or enemy) within 3&quot; and in the Prisoner’s Line of Sight, with SHRAPNEL. Add +1 INJURY DICE to Injury Rolls against models within 1&quot;. Seek Martyrdom: Roll 4D6 and add the dice to make the Prisoner’s own Injury Roll. If the Prisoner survives the game, it can replace the device for 25 ducats or go without it.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -3387,16 +3387,9 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
                 <condition type="atLeast" value="1" field="selections" scope="roster" childId="52bc-6b21-136a-608d" shared="true" includeChildSelections="true"/>
               </conditions>
             </modifier>
-            <modifier type="set" value="25" field="8d43-33fd-332d-17a6">
-              <comment>Procession of the Sacred Affliction Martyrdom Device cost</comment>
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="roster" childId="0d88-774c-22af-e2fc" shared="true" includeChildSelections="true"/>
-              </conditions>
-            </modifier>
           </modifiers>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Minenhelm" hidden="true" id="e7c2-91f4-6a08-3d51" sortIndex="3">
-          <comment>Procession of the Sacred Affliction battlekit (Martyrdom Device upgrade)</comment>
           <costs>
             <cost name="Ducats" typeId="8d43-33fd-332d-17a6" value="10"/>
             <cost name="Glory Points" typeId="f3bb-a7e6-d476-f60b" value="0"/>
@@ -3404,10 +3397,10 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
           <profiles>
             <profile name="Minenhelm" typeId="7079-589c-df69-fa7e" typeName="Battlekit" hidden="false" id="e7c2-91f4-6a08-4001">
               <characteristics>
-                <characteristic name="Type" typeId="3f15-74a1-4d35-3642"/>
-                <characteristic name="Range" typeId="2b32-2f45-9c06-7a77"/>
-                <characteristic name="Keywords" typeId="5093-5528-b08f-1496"/>
-                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Last Act: Add +1 INJURY DICE to the Injury Rolls for models that are within 1&quot; of an Ecclesiastic Prisoner with a Minenhelm when it takes a Detonate ACTION (for a total of +2 INJURY DICE instead of +1). Ecclesiastic Prisoners that have a Minenhelm are automatically killed when their Martyrdom Device detonates. Minenhelm Slam: An Ecclesiastic Prisoner that has a Minenhelm can make a Melee Attack even though they do not have a Melee Weapon.</characteristic>
+                <characteristic name="Type" typeId="3f15-74a1-4d35-3642">Equipment</characteristic>
+                <characteristic name="Range" typeId="2b32-2f45-9c06-7a77">-</characteristic>
+                <characteristic name="Keywords" typeId="5093-5528-b08f-1496">INNATE</characteristic>
+                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Last Act: When a Prisoner with a Minenhelm takes a Detonate ACTION, add another +1 INJURY DICE to Injury Rolls against models within 1&quot; for a total of +2 INJURY DICE. The Prisoner is automatically killed when its device detonates. Minenhelm Slam: Ignore the additional -1 DICE penalty from Feeble Flailing.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -3416,14 +3409,10 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
           </constraints>
           <modifiers>
             <modifier type="set" value="false" field="hidden">
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="0d88-774c-22af-e2fc" shared="true" includeChildSelections="true"/>
-                    <condition type="atLeast" value="1" field="selections" scope="parent" childId="e69f-0453-287c-25ce" shared="true" includeChildSelections="true"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="e69f-0453-287c-25ce" shared="true"/>
+                <condition type="lessThan" value="1" field="selections" scope="roster" childId="52bc-6b21-136a-608d" shared="true" includeChildSelections="true"/>
+              </conditions>
             </modifier>
           </modifiers>
         </selectionEntry>
@@ -3449,10 +3438,6 @@ In this case the Homunculi can make up to two Ranged Attack ACTIONS (if it has 
         <entryLink import="true" name="Fireteams" hidden="false" id="2c3a-f47b-35c7-2877" type="selectionEntryGroup" targetId="e18c-f0d9-1ca3-f7bb" sortIndex="2"/>
         <entryLink import="true" name="Sagas" hidden="false" id="0e49-1ce4-d7db-241f" type="selectionEntryGroup" targetId="3daa-befc-e742-d733" sortIndex="1"/>
       </entryLinks>
-      <infoLinks>
-        <infoLink name="Iron Capirote" id="74e6-284c-eac9-25f4" hidden="false" type="profile" targetId="4813-2d95-702d-d646"/>
-        <infoLink name="Negate [Keyword]" id="870d-ce06-ae67-d5fb" hidden="false" type="rule" targetId="47f9-6914-172d-26a9"/>
-      </infoLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Stigmatic Nun" hidden="false" id="caa2-22ce-1bc5-4d51">
       <profiles>
