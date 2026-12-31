@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="ba52-3616-d7f9-8d0c" name="Campaign Rules" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="13" revision="13" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="ba52-3616-d7f9-8d0c" name="Campaign Rules" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="13" revision="14" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <selectionEntries>
     <selectionEntry type="upgrade" import="true" name="Campaign Rules" hidden="false" id="7346-84e3-dbbb-296d" defaultAmount="1">
       <constraints>
@@ -974,7 +974,7 @@ The saint guides your troops before each battle. The model with the skull gains 
       <selectionEntryGroups>
         <selectionEntryGroup name="Favoured Unit" id="f74a-396c-ab73-225a" hidden="false">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Sipahi Captain" hidden="false" id="b02e-aa07-8eb7-5b66">
+            <selectionEntry type="upgrade" import="true" name="Sipahi Automaton Cavalry" hidden="true" id="b02e-aa07-8eb7-5b66">
               <modifiers>
                 <modifier type="set" value="false" field="hidden">
                   <conditions>

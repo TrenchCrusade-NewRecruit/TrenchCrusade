@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="f569-e9dd-327a-5735" name="Mercenaries" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="11" revision="13" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="f569-e9dd-327a-5735" name="Mercenaries" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="11" revision="14" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <selectionEntries>
     <selectionEntry type="model" import="true" name="Sister of Saint Cosmas" hidden="true" id="39c2-abb6-fef0-f96e">
       <modifiers>
@@ -1576,6 +1576,17 @@ While a model is captured, the model wielding the Crook may only make Melee Atta
                   </conditions>
                 </modifier>
               </modifiers>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <modifiers>
+                    <modifier type="append" value="INNATE" field="8cd6-8018-f2da-5ede" affects="profiles.Weapon" join=", "/>
+                    <modifier type="append" value="INNATE" field="5093-5528-b08f-1496" affects="profiles.Battlekit" join=", "/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="instanceOf" value="1" field="selections" scope="model" childId="fd8d-e9e0-2540-a257" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+              </modifierGroups>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Sword and Pistol" hidden="false" id="8574-a583-8009-ce6d">
               <infoLinks>
@@ -1592,6 +1603,13 @@ While a model is captured, the model wielding the Crook may only make Melee Atta
                 <infoLink name="Pistol" id="13a7-a63a-23af-597c" hidden="false" type="rule" targetId="845a-d3e1-69b8-687e"/>
                 <infoLink name="Critical" id="6526-1f6e-5512-f0e0" hidden="false" type="rule" targetId="7c40-254f-6d33-854c"/>
               </infoLinks>
+              <modifiers>
+                <modifier type="append" value="INNATE" field="8cd6-8018-f2da-5ede" affects="profiles.Weapon" join=", ">
+                  <conditions>
+                    <condition type="instanceOf" value="1" field="selections" scope="model" childId="fd8d-e9e0-2540-a257" shared="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Greatsword" hidden="false" id="71c7-f896-d812-77c5">
               <modifiers>
@@ -1600,9 +1618,22 @@ While a model is captured, the model wielding the Crook may only make Melee Atta
                     <condition type="atLeast" value="1" field="selections" scope="model" childId="6ffb-5ac2-a05a-8c44" shared="true" includeChildSelections="true"/>
                   </conditions>
                 </modifier>
+                <modifier type="replace" value="INNATE" field="8cd6-8018-f2da-5ede" affects="profiles.Weapon" arg="HEAVY" join=", ">
+                  <conditions>
+                    <condition type="instanceOf" value="1" field="selections" scope="model" childId="fd8d-e9e0-2540-a257" shared="true"/>
+                  </conditions>
+                </modifier>
               </modifiers>
               <infoLinks>
-                <infoLink name="Heavy" id="3be2-611d-3899-ad85" hidden="false" type="rule" targetId="fbac-638f-ff95-d704"/>
+                <infoLink name="Heavy" id="3be2-611d-3899-ad85" hidden="false" type="rule" targetId="fbac-638f-ff95-d704">
+                  <modifiers>
+                    <modifier type="set" value="true" field="hidden">
+                      <conditions>
+                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="fd8d-e9e0-2540-a257" shared="true"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </infoLink>
                 <infoLink name="+/- Injury Dice" id="459a-cca0-4ed6-7ae0" hidden="false" type="rule" targetId="9880-1ec6-9767-4698"/>
                 <infoLink name="Great Sword/Axe" id="0160-b718-7fb2-733d" hidden="false" type="profile" targetId="2257-4155-dd7d-8641"/>
                 <infoLink name="Critical" id="4185-bb47-b83b-196b" hidden="false" type="rule" targetId="7c40-254f-6d33-854c"/>
@@ -1611,7 +1642,15 @@ While a model is captured, the model wielding the Crook may only make Melee Atta
           </selectionEntries>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9703-103e-3161-8b33" includeChildSelections="false"/>
+            <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="e198-2810-ea96-4f0e" includeChildSelections="false"/>
           </constraints>
+          <modifiers>
+            <modifier type="set" value="1" field="e198-2810-ea96-4f0e">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="model" childId="fd8d-e9e0-2540-a257" shared="true"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <rules>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="27" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="28" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Equipment" id="6fa6-9678-f5af-3bf2" hidden="false">
       <selectionEntries>
@@ -6728,7 +6728,7 @@ In addition when this unit take the Retreat Action, Melee Attack Success Roll ma
                 </profile>
                 <profile name="Sipahi" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="73bb-505e-f430-bf27">
                   <characteristics>
-                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Sipahi Automaton Cavalry often serves as infantry in the Iron Wall’s units to reinforce areas under severe pressure. A Defenders of the Iron Wall Warband can include up to 1 Sipahi Automaton Cavalry Mercenary at a cost of 110 ducats. They use the Mercenary Entry for a Mamluk Faris but you cannot change their Battlekit in any way. Note that this does not stop you from recruiting a Mamluk Faris as a Mercenary as well.</characteristic>
+                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Defenders of the Iron Wall warband can recruit one Sipahi Automaton Cavalry for 110 ducats. It uses the Mamluk Faris entry with the SULTANATE keyword in place of MERCENARY. Its Battlekit is INNATE and it cannot purchase additional Battlekit. The warband can also recruit a Mamluk Faris as a Mercenary.</characteristic>
                   </characteristics>
                 </profile>
                 <profile name="Grand Cannons" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="cb35-4e62-68d3-257c">
@@ -7538,15 +7538,19 @@ In addition, any BLOOD MARKER this model gains may not be used to incur penaltie
       <modifierGroups>
         <modifierGroup type="and">
           <modifiers>
-            <modifier type="set" value="Sipahi Captain" field="name" affects="profiles.Unit"/>
+            <modifier type="set" value="Sipahi Automaton Cavalry" field="name" affects="profiles.Unit"/>
             <modifier type="set" value="0" field="f3bb-a7e6-d476-f60b"/>
-            <modifier type="set" value="Sipahi Captain" field="name"/>
+            <modifier type="set" value="Sipahi Automaton Cavalry" field="name"/>
             <modifier type="set" value="110" field="8d43-33fd-332d-17a6"/>
+            <modifier type="remove" value="3dfb-701d-e89c-eba2" field="category"/>
+            <modifier type="append" value="INNATE" field="8cd6-8018-f2da-5ede" affects="profiles.Weapon" join=", "/>
+            <modifier type="append" value="INNATE" field="5093-5528-b08f-1496" affects="profiles.Battlekit" join=", "/>
           </modifiers>
         </modifierGroup>
       </modifierGroups>
       <categoryLinks>
         <categoryLink name="Troop" hidden="false" id="4fc9-282c-d78d-86a0" targetId="bd43-ddb1-262d-4489" primary="true"/>
+        <categoryLink name="Sultanate" hidden="false" id="bab5-0179-7108-4408" targetId="fd8d-e9e0-2540-a257" primary="false"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="roster" shared="false" id="1475-2b45-f97c-a258" includeChildSelections="true"/>
@@ -7564,6 +7568,13 @@ In addition, any BLOOD MARKER this model gains may not be used to incur penaltie
           </repeats>
         </modifier>
       </modifiers>
+      <profiles>
+        <profile name="Innate Battlekit" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="d91e-c163-6ee7-4d7e">
+          <characteristics>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Choose one of the Mamluk Faris loadouts when recruiting this model. It can swap between these loadouts in a Quartermaster Step. All of its Battlekit is INNATE. It cannot purchase additional Battlekit.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Assigned Sword" hidden="false" id="0ef5-5146-4d29-b5c1">
           <profiles>
@@ -7580,7 +7591,7 @@ In addition, any BLOOD MARKER this model gains may not be used to incur penaltie
                 <characteristic typeId="3f15-74a1-4d35-3642" name="Type"/>
                 <characteristic typeId="2b32-2f45-9c06-7a77" name="Range"/>
                 <characteristic typeId="5093-5528-b08f-1496" name="Keywords"/>
-                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Enables the &quot;Mamluk-Guarded&quot; Fireteam option for Elites.</characteristic>
+                <characteristic name="Rules" typeId="4834-43a9-1c93-9062">Enables the &quot;Sipahi-Guarded&quot; Fireteam option for Elites.</characteristic>
               </characteristics>
             </profile>
           </profiles>
