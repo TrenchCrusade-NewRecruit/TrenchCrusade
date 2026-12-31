@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="26" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="27" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Equipment" id="6fa6-9678-f5af-3bf2" hidden="false">
       <selectionEntries>
@@ -4294,6 +4294,9 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
         <entryLink import="true" name="Exploration Upgrades" hidden="false" id="37e8-e3d3-9014-e8fd" type="selectionEntryGroup" targetId="6aaa-88b6-f64b-4776" sortIndex="7"/>
         <entryLink import="true" name="Fireteam" hidden="false" id="5a51-7acd-54dd-b10f" type="selectionEntryGroup" targetId="09f8-fd32-af0a-a131" sortIndex="2"/>
         <entryLink import="true" name="Shovel" hidden="false" id="d60c-acba-1daf-af1d" type="selectionEntry" targetId="d0a8-ad68-ad47-83f5">
+          <modifiers>
+            <modifier type="set" value="INNATE" field="5093-5528-b08f-1496" affects="profiles.Battlekit"/>
+          </modifiers>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c615-9611-094f-30af-min" includeChildSelections="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c615-9611-094f-30af-max" includeChildSelections="false"/>
@@ -4361,7 +4364,7 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
         </profile>
         <profile name="Set Mine" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="5920-36e6-b95e-f0b4">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Sultanate Sapper can take a Set Mine ACTION if they are in contact with a terrain piece that measures up to 8&quot; by 8&quot;. If they do so, take a Success Roll for the model and add +2 DICE to the roll. If the roll is a Failure, nothing happens. If the roll is a Success or a Critical Success, the terrain piece becomes Mined.</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Sultanate Sapper can take a Set Mine ACTION while in contact with a terrain piece measuring up to 8&quot; by 8&quot; that lacks MINED. Make a Success Roll with +2 DICE. On a Success or Critical Success, the terrain piece gains MINED.</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
@@ -4379,17 +4382,22 @@ Hypnotic Eyes Alchemical Formulas.</characteristic>
         </profile>
         <profile name="Defuse Mine" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="a162-b451-9a8d-5f6a">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When you move a Sultanate Sapper into contact with a terrain piece that has been Mined, you can say the Sultanate Sapper will halt and try to defuse the mine before it detonates (▶ see Detonating Mines below). If you do so, take a Risky Success Roll for the model. If the roll is a Failure, the mine detonates anyway and the Sultanate Sapper’s Activation ends. If the roll is a Success or a Critical Success, the mine does not detonate and the terrain piece is no longer considered to be Mined</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When a Sultanate Sapper moves into contact with a marker or terrain piece with MINED, they may halt and make a Risky Success Roll. On a Success or Critical Success, remove MINED from the marker or terrain piece. On a Failure, the Sapper’s Activation ends and the marker or terrain piece keeps MINED.</characteristic>
           </characteristics>
         </profile>
         <profile name="Forward Positions" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="b748-eebc-d4a5-19c4">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When you deploy a Sultanate Sapper for the first time in a game, you must deploy them up to 6&quot; away from your deployment zone and in contact with a terrain piece that is at least ½&quot; high.</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When first deployed in a game, a Sultanate Sapper may deploy up to 6&quot; from their deployment zone, in contact with a terrain piece at least ½&quot; high.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Detonating Mine" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="1003-fdc1-a7f2-68de">
+        <profile name="Negate Mined" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="39b2-9306-dfc5-441b">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">When a model moves into contact with a Mined terrain piece, the mine will detonate unless the model is the one that set the mine, or has the Defuse Mine ability (▶ see above). Make an Injury Roll with the SHRAPNEL Keyword for the model that detonated the mine. The terrain piece is then no longer considered to be Mined. If the model wasn’t taken Down or Out of Action, it can then continue its move. Flying models only detonate a mine if they finish a move in contact with a Mined terrain piece (they can fly across it without setting it off ).</characteristic>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">The Sultanate Sapper ignores the effects of MINED.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Mined" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="1003-fdc1-a7f2-68de">
+          <characteristics>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Moving into contact with a marker or terrain piece with MINED detonates it unless the model has NEGATE MINED. Make a SHRAPNEL Injury Roll for the triggering model and remove MINED from the marker or terrain. The model may continue moving if it avoids being taken Down or Out of Action. A FLYING model triggers a mine only when it finishes its move in contact.</characteristic>
           </characteristics>
         </profile>
         <profile name="Improvised Trap" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="true" id="f851-26c0-c31f-c85d">
@@ -6710,7 +6718,7 @@ In addition when this unit take the Retreat Action, Melee Attack Success Roll ma
                 </profile>
                 <profile name="Sapper Corps" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="b1c7-e723-e5f9-9cc6">
                   <characteristics>
-                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">The standard divisions assigned to the Iron Wall have doublestrength Sapper detachments. A Defenders of the Iron Wall Warband can have 0-4 Sultanate Sappers.</characteristic>
+                    <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Defenders of the Iron Wall warband can have up to four Sultanate Sappers. Add +1 DICE to Risky Success Rolls when a Sultanate Sapper in this warband attempts to Climb.</characteristic>
                   </characteristics>
                 </profile>
                 <profile name="Janissary Officers" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="c0e9-c5f5-44f9-a07b">
