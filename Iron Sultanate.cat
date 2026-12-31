@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="25" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="72ab-daa4-80ee-e9a5" name="Iron Sultanate" gameSystemId="sys-4f3d-c5c9-7df1-ad01" gameSystemRevision="21" revision="26" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="Equipment" id="6fa6-9678-f5af-3bf2" hidden="false">
       <selectionEntries>
@@ -1433,23 +1433,22 @@ Once a Ranged Attack has been made with this weapon, It cannot be used again.</c
         <entryLink import="true" name=" Sultanate Grand Cannon" hidden="true" id="3170-6b1d-e2ce-2be6" type="selectionEntry" targetId="bf03-e9ef-b9e7-b490" sortIndex="6">
           <modifiers>
             <modifier type="set" value="false" field="hidden">
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditionGroups>
-                    <conditionGroup type="or">
-                      <conditions>
-                        <condition type="instanceOf" value="1" field="selections" scope="model" childId="e62d-c06e-ce35-428b" shared="true"/>
-                        <condition type="atLeast" value="1" field="selections" scope="model" childId="6603-2315-97b5-d845" shared="true" includeChildSelections="true"/>
-                      </conditions>
-                    </conditionGroup>
-                  </conditionGroups>
-                  <conditions>
-                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="6032-5543-8548-b9ac" shared="true" includeChildSelections="true"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="model" childId="e62d-c06e-ce35-428b" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="roster" childId="6032-5543-8548-b9ac" shared="true" includeChildSelections="true"/>
+              </conditions>
             </modifier>
           </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bbe1-8da4-3da9-4bdc" includeChildSelections="false"/>
+          </constraints>
+          <profiles>
+            <profile name="Mobile Grand Cannon" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="f04c-2418-d348-4064">
+              <characteristics>
+                <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">A Brazen Bull carries the Grand Cannon as a 1-Handed Ranged Weapon. The Cannon is lost if removed from the Brazen Bull or if the Brazen Bull leaves the Warband. It cannot be redeployed as a gun battery.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
           <infoLinks>
             <infoLink name="Heavy" id="46a4-f568-b4f9-1ca0" hidden="false" type="rule" targetId="fbac-638f-ff95-d704"/>
             <infoLink name="Ignore Armour" id="0736-e12a-fab7-fcde" hidden="false" type="rule" targetId="f745-3388-e51a-0637"/>
@@ -3043,8 +3042,8 @@ This Alchemist cannot have a Medi-kit. Instead, when you Activate this Alchemis
               <characteristics>
                 <characteristic name="Type" typeId="f90e-171a-4ca6-3845">1-handed</characteristic>
                 <characteristic name="Range" typeId="31a7-b5e8-41dc-5fd1">48&quot;</characteristic>
-                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+2 INJURY DICE, HEAVY IGNORE ARMOUR, DEPLOYABLE</characteristic>
-                <characteristic name="Rules" typeId="87f0-637b-734a-22eb">Unstoppable Object: If a model that has been hit by a Sultanate Grand Cannon is not taken Out of Action by the Injury Roll, it is pushed D6&quot; in a straight line directly away from the attacking model. The model stops if it pushed into another model, Impassable terrain or a terrain piece it cannot cross without having to Climb.</characteristic>
+                <characteristic name="Keywords" typeId="8cd6-8018-f2da-5ede">+2 INJURY DICE, DEPLOYABLE, HEAVY, IGNORE ARMOUR</characteristic>
+                <characteristic name="Rules" typeId="87f0-637b-734a-22eb">Unstoppable Object: If the Injury Roll does not take a model hit by the Sultanate Grand Cannon Out of Action, the model makes a forced move D6&quot; straight away from the attacker, even if it is Down.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -6816,11 +6815,16 @@ In exchange for losing their Counter-charge ability, Janissaries (and a Model th
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Emplaced Grand Cannon" hidden="true" id="822b-60fe-7f4e-1ecf">
       <profiles>
-        <profile name="Stationary Turret" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="6fdf-d846-089e-c199">
+        <profile name="Grand Cannon Gun Battery" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="6fdf-d846-089e-c199">
           <characteristics>
-            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Deploying a Gun Battery: A Grand Cannon that is included in the Armoury on a Warband’s roster as a gun battery must be mounted on its own 50mm base. It is deployed in the same way as a unit when the Warband is deployed. After it has been deployed it is treated as a piece of Impassable terrain and cannot be moved or attacked during the game.
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">Deploying a Gun Battery: An Armoury Grand Cannon Gun Battery uses a 50mm base and is represented by Impassable terrain at least ½&quot; high. Deploy it as a model when the Warband deploys.
 
-* Firing a Gun Battery: Each Grand Cannon weapon battery can be used once per Turn by a friendly model that is within 1&quot; of it, as long as both the friendly model and the Grand Cannon are not within 1&quot; of an enemy model, and as long as the friendly model does not move as part of the same Activation. The friendly model must take a Shoot ACTION, and can then use the Grand Cannon as the Ranged Weapon for the attack using the profile above (if the model is an Alchemist, then its Mastery of the Elements ability will apply to the attack). Measure the range and check the Line of Sight using the Grand Cannon instead of the attacking model. In a campaign the Grand Cannon gun battery is assumed to have been returned to the Warband’s Armoury at the end of the game, and will be available to be deployed in the Warband’s next game.</characteristic>
+Firing a Gun Battery: Each Grand Cannon Gun Battery can be used once per Turn by a friendly model that is within 1&quot; of it, as long as both the friendly model and the Grand Cannon are not within 1&quot; of an enemy model, and as long as the friendly model does not move as part of the same Activation. The friendly model must take a Shoot ACTION, and can then use the Grand Cannon as the Ranged Weapon for the attack using the profile above (if the model is an Alchemist, then its Mastery of the Elements ability will apply to the attack). Measure the range and check the Line of Sight using the Grand Cannon instead of the attacking model. In a campaign the Grand Cannon gun battery is assumed to have been returned to the Warband’s Armoury at the end of the game, and will be available to be deployed in the Warband’s next game.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Reposition! ACTION" typeId="058c-866b-6487-ccc4" typeName="Ability" hidden="false" id="9476-5589-5fca-49d8">
+          <characteristics>
+            <characteristic name="Description" typeId="2ecd-b4ff-9e78-a8e2">During its Activation, a friendly Brazen Bull in contact with the gun battery can take a Reposition! ACTION in place of a Move, Dash or Charge ACTION. Move the Bull in a straight line towards the battery up to its Movement Characteristic, pushing the battery directly ahead. Both stop when the battery would come within 2&quot; of a model other than the Bull or a terrain piece more than ½&quot; high.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6836,7 +6840,8 @@ In exchange for losing their Counter-charge ability, Janissaries (and a Model th
         </entryLink>
       </entryLinks>
       <categoryLinks>
-        <categoryLink targetId="d18f-b919-ecdf-be4a" id="6e82-e34a-32e4-5814" primary="true" name="Stationary"/>
+        <categoryLink targetId="705b-e23f-e9c2-58ab" id="e2d3-e729-f655-490c" primary="true" name="Configuration"/>
+        <categoryLink targetId="d18f-b919-ecdf-be4a" id="6e82-e34a-32e4-5814" primary="false" name="Stationary"/>
       </categoryLinks>
       <modifiers>
         <modifier type="set" value="false" field="hidden">
